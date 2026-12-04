@@ -86,7 +86,7 @@ footer .footer-name{font-size:12px;font-weight:400;letter-spacing:0;color:var(--
   font-size: 12px;
   cursor: pointer;
 }
-.hero-inner { min-height: var(--hero-min-height); padding-block: 68px 25px; }
+.hero-inner { min-height: var(--hero-min-height); padding-block: 54px 25px; }
 .hero h1 {
   margin-block: 22px;
   font-size: clamp(42px, 5.8vw, 81px);
@@ -98,7 +98,7 @@ footer .footer-name{font-size:12px;font-weight:400;letter-spacing:0;color:var(--
 .dot { background: var(--blue); }
 .hero-bottom p { color: var(--muted); line-height: 1.65; }
 .hero-secondary { border-color: var(--line); }
-.hero-meta { margin-top: 40px; color: var(--muted); border-color: var(--line); }
+.hero-meta { margin-top: 28px; color: var(--muted); border-color: var(--line); }
 .hero .button, .contact .button { padding: 14px 18px; font-size: 14px; font-weight: 650; }
 .outlook { padding-top: 70px; padding-bottom: 30px; }
 .outlook h2, .about h2, .contact h2 {
@@ -130,7 +130,9 @@ footer .footer-name{font-size:12px;font-weight:400;letter-spacing:0;color:var(--
 @media (max-width: 760px) {
   :root { --header-height: 70px; --hero-min-height: 540px; }
   .wrap { width: calc(100% - 36px); }
-  .hero-inner { padding-top: 48px; }
+  .hero-inner { padding-top: 45px; }
+  .hero-meta { margin-top: 18px; }
+  .hero-bottom p { margin-bottom: 24px; }
   .hero-water { inset-inline-start: 0; opacity: .22; }
   .outlook, #flow { padding-top: 48px; }
   .services, .about { padding-bottom: 48px; }
