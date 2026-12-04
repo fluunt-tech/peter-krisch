@@ -1,5 +1,6 @@
 const video = document.querySelector(".hero-water video");
 const button = document.querySelector(".hero-motion");
+video.defaultPlaybackRate = 0.75;
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const english = document.documentElement.lang === "en";
 const playLabel = english ? "Play the river video" : "Wasserbewegung abspielen";
@@ -11,6 +12,7 @@ function updateButton() {
 }
 
 async function playVideo() {
+  video.playbackRate = video.defaultPlaybackRate;
   if (!video.hasAttribute("src")) video.src = video.dataset.src;
   try {
     await video.play();
