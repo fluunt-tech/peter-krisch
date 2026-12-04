@@ -221,6 +221,7 @@ footer .footer-name{font-size:12px;font-weight:400;letter-spacing:0;color:var(--
 
 @media (max-width: 420px) {
   :root { --hero-min-height: 600px; }
+  .hero h1 { font-size: clamp(24px, 7.6vw, 36px); }
 }
 
 .header nav a.nav-contact, .header .mobile-contact {
