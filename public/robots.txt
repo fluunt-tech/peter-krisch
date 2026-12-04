@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://interim.fluunt.de/sitemap.xml
