@@ -1,10 +1,13 @@
 const video = document.querySelector(".hero-water video");
 const button = document.querySelector(".hero-motion");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const english = document.documentElement.lang === "en";
+const playLabel = english ? "Play the river video" : "Wasserbewegung abspielen";
+const pauseLabel = english ? "Pause the river video" : "Wasserbewegung pausieren";
 
 function updateButton() {
-  button.textContent = video.paused ? "Abspielen" : "Pause";
-  button.setAttribute("aria-label", video.paused ? "Wasserbewegung abspielen" : "Wasserbewegung pausieren");
+  button.textContent = video.paused ? (english ? "Play" : "Abspielen") : "Pause";
+  button.setAttribute("aria-label", video.paused ? playLabel : pauseLabel);
 }
 
 async function playVideo() {

@@ -2,10 +2,13 @@ const header = document.querySelector('.header');
 const button = header.querySelector('.menu-toggle');
 const navigation = header.querySelector('nav');
 const mobile = window.matchMedia('(max-width: 700px)');
+const english = document.documentElement.lang === "en";
+const openLabel = english ? "Open menu" : "Menü öffnen";
+const closeLabel = english ? "Close menu" : "Menü schließen";
 
 function setOpen(open) {
   button.setAttribute('aria-expanded', String(open));
-  button.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
+  button.setAttribute('aria-label', open ? closeLabel : openLabel);
   header.classList.toggle('menu-open', open);
 }
 
