@@ -87,7 +87,7 @@ footer .footer-name{font-size:12px;font-weight:400;letter-spacing:0;color:var(--
   z-index: 2;
   min-height: 32px;
   padding: 4px 10px;
-  border: 1px solid var(--ink);
+  border: 1px solid transparent;
   background: var(--surface);
   color: var(--ink);
   font: inherit;
@@ -189,7 +189,7 @@ footer .footer-name{font-size:12px;font-weight:400;letter-spacing:0;color:var(--
 .header nav a.nav-contact, .header .mobile-contact {
   background: var(--button-blue);
   color: #fff;
-  border-color: var(--ink);
+  border-color: transparent;
 }
 .header nav a.nav-contact:hover, .header .mobile-contact:hover { background: var(--blue-hover); }
 
