@@ -110,18 +110,52 @@ footer .footer-name{font-size:12px;font-weight:400;letter-spacing:0;color:var(--
 .hero-secondary { border-color: var(--line); }
 .hero-meta { margin-top: 28px; color: var(--muted); border-color: var(--line); }
 .hero .button, .contact .button { padding: 14px 18px; font-size: 14px; font-weight: 650; }
-.outlook { padding-top: 70px; padding-bottom: 30px; }
-.outlook h2, .about h2, .contact h2 {
+.outlook { display: block; padding-block: 70px 28px; }
+.section-label {
+  display: block;
+  padding-top: 0;
+  margin-bottom: 17px;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: .14em;
+  line-height: 1.5;
+}
+.outlook h2, .experience h2, .about h2, .contact h2, .booking h2 {
+  margin: 0 0 14px;
   font-size: clamp(32px, 4vw, 51px);
   line-height: 1.05;
   letter-spacing: -.052em;
   font-weight: 500;
 }
+.outlook p, .experience > p, .about p, .contact p, .booking > p {
+  max-width: 660px;
+  font-size: 16px;
+  line-height: 1.65;
+}
+.outlook .text-link { margin-top: 4px; }
+#flow { padding-top: 70px; }
 .services { gap: 16px; padding-bottom: 70px; }
-.services article { padding: 23px; border: 1px solid var(--line); border-top: 3px solid var(--blue); background: white; }
+.services article, #flow + .services article {
+  padding: 23px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--blue);
+  background: white;
+}
 .services article::before { display: none; }
-.services h3 { margin-top: 12px; }
-#flow + .services article { padding: 23px; border: 1px solid var(--line); border-top: 3px solid var(--blue); }
+.services article > span {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: .14em;
+}
+.services h3 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -.035em;
+}
+.services p { font-size: 16px; line-height: 1.65; }
 .experience { background: var(--surface); }
 .about {
   grid-template-columns: 160px minmax(0, 1fr);
@@ -131,7 +165,8 @@ footer .footer-name{font-size:12px;font-weight:400;letter-spacing:0;color:var(--
 }
 .portrait { width: 160px; }
 .portrait > img { border-radius: 50%; filter: none; }
-.contact { background: var(--surface); color: var(--ink); }
+.contact { background: var(--surface); color: var(--ink); padding: 58px 0; margin-bottom: 0; }
+.booking { padding-block: 70px; }
 .contact .section-label, .contact em { color: var(--ink); }
 .contact p, .contact-details { color: var(--muted); }
 .contact-details { border-color: var(--line); }
@@ -150,7 +185,9 @@ footer .footer-name{font-size:12px;font-weight:400;letter-spacing:0;color:var(--
   .hero-bottom p { margin-bottom: 24px; font-size: 15px; }
   .hero-water { inset-inline-start: 0; opacity: .22; }
   .outlook, #flow { padding-top: 48px; }
+  .services { grid-template-columns: 1fr; }
   .services, .about { padding-bottom: 48px; }
+  .experience, .booking { padding-block: 48px; }
 }
 @media (max-width: 700px) {
   .logo { gap: 9px; }
