@@ -60,7 +60,6 @@ section[id]{scroll-margin-top:125px}
 
 .booking{padding-bottom:60px}.booking h2{font-size:clamp(30px,4vw,45px);font-weight:400;letter-spacing:-1px;margin:22px 0 15px}.booking>p{font-size:15px;color:var(--muted);line-height:1.8}.booking-calendar{display:block;width:100%;height:760px;border:0;background:#fff;margin-top:25px}.booking-fallback a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}@media(max-width:700px){.booking-calendar{height:850px}.booking-fallback{font-size:13px!important}}@media(max-width:360px){.booking{width:100%}.booking>.section-label,.booking>h2,.booking>p{margin-left:20px;margin-right:20px}}
 
-
 /* Shared FLUUNT layout, with Interim blue accents. */
 :root { --hero-min-height: 600px; --header-height: 84px; --line: #d7e4ef; }
 .wrap { width: min(1190px, calc(100% - 88px)); }
@@ -280,19 +279,6 @@ section[id]{scroll-margin-top:125px}
   object-fit: contain;
 }
 
-
 .footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 25px; font-size: 14px; }
 .footer nav { display: flex; width: auto; gap: 8px 18px; flex-wrap: wrap; }
 .footer a { text-decoration: underline; text-underline-offset: .23em; }
-
-.fluunt-overview { background: var(--surface); border-bottom: 1px solid #e3ded5; }
-.fluunt-overview a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 34px;
-  color: var(--ink);
-  font-size: 13px;
-  text-decoration: underline;
-  text-underline-offset: .2em;
-}
-.fluunt-overview a:hover { text-decoration-thickness: 2px; }
