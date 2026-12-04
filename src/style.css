@@ -116,7 +116,7 @@ footer .footer-name{font-size:12px;font-weight:400;letter-spacing:0;color:var(--
 .hero h1 {
   margin-block: 22px;
   font-size: clamp(42px, 5.8vw, 72px);
-  font-weight: 500;
+  font-weight: 400;
   line-height: .99;
   letter-spacing: -.066em;
 }
