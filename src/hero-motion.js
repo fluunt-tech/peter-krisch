@@ -1,0 +1,41 @@
+const video = document.querySelector(".hero-water video");
+const button = document.querySelector(".hero-motion");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+function updateButton() {
+  button.textContent = video.paused ? "Abspielen" : "Pause";
+  button.setAttribute("aria-label", video.paused ? "Wasserbewegung abspielen" : "Wasserbewegung pausieren");
+}
+
+async function playVideo() {
+  if (!video.hasAttribute("src")) video.src = video.dataset.src;
+  try {
+    await video.play();
+  } catch {
+    updateButton();
+  }
+}
+
+function applyMotionPreference() {
+  button.hidden = reducedMotion.matches;
+  if (reducedMotion.matches) {
+    video.pause();
+    video.classList.remove("is-ready");
+  } else {
+    playVideo();
+  }
+}
+
+video.addEventListener("playing", () => video.classList.add("is-ready"));
+video.addEventListener("play", updateButton);
+video.addEventListener("pause", updateButton);
+video.addEventListener("error", () => {
+  video.classList.remove("is-ready");
+  button.hidden = true;
+});
+button.addEventListener("click", () => {
+  if (video.paused) playVideo();
+  else video.pause();
+});
+reducedMotion.addEventListener("change", applyMotionPreference);
+applyMotionPreference();
