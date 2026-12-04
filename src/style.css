@@ -95,8 +95,7 @@ footer .footer-name{font-size:12px;font-weight:400;letter-spacing:0;color:var(--
   inset: 0;
   background:
     linear-gradient(0deg, var(--surface) 0%, #f6f4efed 7%, #f6f4ef00 25%),
-    linear-gradient(90deg, var(--surface), #f6f4efeb 14%, #f6f4ef00 70%),
-    linear-gradient(#31b6fd38, #31b6fd38);
+    linear-gradient(90deg, var(--surface), #f6f4efeb 14%, #f6f4ef00 70%);
 }
 .hero-motion {
   position: absolute;
