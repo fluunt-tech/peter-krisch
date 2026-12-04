@@ -118,6 +118,7 @@ section[id]{scroll-margin-top:125px}
   letter-spacing: -.066em;
 }
 .intro, .hero h1 em { color: var(--ink); }
+:lang(de) #hero-title em { font-style: italic; }
 .intro { font-size: 11px; }
 .hero-secondary { font-size: 14px; }
 .intro::before, .section-label::before {
