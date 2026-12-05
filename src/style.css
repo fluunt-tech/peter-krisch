@@ -282,21 +282,6 @@ section[id]{scroll-margin-top:125px}
 .footer nav { display: flex; width: auto; gap: 8px 18px; flex-wrap: wrap; }
 .footer a { text-decoration: underline; text-underline-offset: .23em; }
 
-.direct-contact {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  align-items: start;
-  gap: 16px 24px;
-  margin-top: 24px;
-  padding: clamp(18px, 3vw, 32px);
-  border: 1px solid var(--line);
-  border-inline-start: 3px solid var(--button-blue);
-  background: var(--surface);
-}
-.direct-contact h3 { margin: 0; color: var(--ink); font-size: 19px; font-weight: 600; line-height: 1.4; }
-.direct-contact p { margin: 0; font-size: 16px; line-height: 1.5; }
-.direct-contact a { color: var(--ink); text-decoration: underline; text-underline-offset: .23em; }
-.direct-contact small { display: block; margin-top: 2px; color: var(--muted); font-size: 14px; }
-@media (max-width: 640px) {
-  .direct-contact { grid-template-columns: 1fr; }
-}
+.footer-contact { display: grid; gap: 6px; }
+.footer-contact .phone-contact { display: grid; justify-items: start; gap: 2px; }
+.footer-contact small { color: var(--muted); font-size: 13px; }
