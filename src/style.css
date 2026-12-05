@@ -199,9 +199,9 @@ section[id]{scroll-margin-top:125px}
 }
 @media (max-width: 760px) {
   .header nav { gap: 13px; }
-  :root { --header-height: 70px; --hero-min-height: 540px; }
+  :root { --header-height: 70px; }
   .wrap { width: calc(100% - 36px); }
-  .hero-inner { justify-content: flex-start; padding-block: 30px 171px; }
+  .hero-inner { min-height: 0; justify-content: flex-start; padding-block: 30px 171px; }
   .hero h1 { font-size: clamp(36px, 5.8vw, 44px); }
   .hero-bottom p { margin-bottom: 24px; font-size: 15px; }
   .hero-water {
@@ -248,7 +248,6 @@ section[id]{scroll-margin-top:125px}
 }
 
 @media (max-width: 420px) {
-  :root { --hero-min-height: 600px; }
   .hero h1 { font-size: clamp(24px, 7.6vw, 36px); }
 }
 
