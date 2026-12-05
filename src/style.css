@@ -286,3 +286,5 @@ section[id]{scroll-margin-top:125px}
 .certification-details summary { padding-block: 15px; color: var(--ink); font-weight: 650; cursor: pointer; }
 .certification-details p { margin: 0 0 12px; }
 .certification-details p:last-child { margin-bottom: 16px; }
+
+.button, .hero-secondary, .text-link, .nav-contact, .mobile-contact { column-gap: .6em; }
