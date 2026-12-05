@@ -184,7 +184,7 @@ section[id]{scroll-margin-top:125px}
 .experience { background: var(--surface); }
 .about {
   grid-template-columns: 160px minmax(0, 1fr);
-  align-items: center;
+  align-items: start;
   gap: 30px;
   padding-block: 70px;
 }
@@ -242,7 +242,7 @@ section[id]{scroll-margin-top:125px}
     background: transparent;
     font-size: inherit;
   }
-  .about { grid-template-columns: 100px minmax(0, 1fr); align-items: start; gap: 20px; }
+  .about { grid-template-columns: 100px minmax(0, 1fr); gap: 20px; }
   .portrait { width: 100px; }
 }
 @media (max-width: 460px) {
