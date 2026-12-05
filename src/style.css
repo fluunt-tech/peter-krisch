@@ -202,17 +202,17 @@ section[id]{scroll-margin-top:125px}
   .header nav { gap: 13px; }
   :root { --header-height: 70px; --hero-min-height: 540px; }
   .wrap { width: calc(100% - 36px); }
-  .hero-inner { justify-content: flex-start; padding-block: 30px 154px; }
+  .hero-inner { justify-content: flex-start; padding-block: 30px 171px; }
   .hero h1 { font-size: clamp(36px, 5.8vw, 44px); }
   .hero-meta { margin-top: 10px; padding-top: 10px; }
   .hero-bottom p { margin-bottom: 24px; font-size: 15px; }
   .hero-water {
     inset: auto 0 0;
-    height: 146px;
+    height: 155px;
     background-position: 65% 40%;
   }
   .hero-water video { object-position: 65% 40%; }
-  .hero-water::after { background: linear-gradient(180deg, var(--surface), #f6f4ef00 30%); }
+  .hero-water::after { display: none; }
   .hero-motion { top: auto; bottom: 10px; }
   .outlook, #flow { padding-top: 48px; }
   .services { grid-template-columns: 1fr; }
