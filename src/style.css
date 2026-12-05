@@ -281,3 +281,8 @@ section[id]{scroll-margin-top:125px}
 .footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 25px; font-size: 14px; }
 .footer nav { display: flex; width: auto; gap: 8px 18px; flex-wrap: wrap; }
 .footer a { text-decoration: underline; text-underline-offset: .23em; }
+
+.certification-details { margin-top: 16px; border-block: 1px solid var(--line); }
+.certification-details summary { padding-block: 15px; color: var(--ink); font-weight: 650; cursor: pointer; }
+.certification-details p { margin: 0 0 12px; }
+.certification-details p:last-child { margin-bottom: 16px; }
