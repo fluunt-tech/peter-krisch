@@ -305,4 +305,8 @@ section[id]{scroll-margin-top:125px}
 .fluunt-network .network-subpages { display: block; padding: 4px; background: #fff; border: 1px solid #ded9ce; }
 .fluunt-network .network-subpages a { border: 0; min-height: 44px; }
 .fluunt-network .network-subpages a:hover { background: #f6f4ef; }
-.fluunt-network .network-subpages { position: absolute; z-index: 3; inset: auto 0 100%; box-shadow: 0 -6px 16px #22282d1a; }
+.fluunt-network summary > span::before { content: "⌄"; }
+@media (hover: hover) and (min-width: 760px) {
+  .fluunt-network summary > span::before { content: "⌃"; }
+  .fluunt-network .network-subpages { position: absolute; z-index: 3; inset: auto 0 100%; box-shadow: 0 -6px 16px #22282d1a; }
+}
