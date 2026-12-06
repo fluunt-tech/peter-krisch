@@ -285,3 +285,14 @@ section[id]{scroll-margin-top:125px}
 .certification-details p:last-child { margin-bottom: 16px; }
 
 .button, .hero-secondary, .text-link, .nav-contact, .mobile-contact { column-gap: .6em; }
+
+.fluunt-network { background: #f6f4ef; border-block: 1px solid #ded9ce; }
+.fluunt-network .wrap { padding-block: 28px; }
+.fluunt-network h2 { margin: 0 0 14px; font-size: 20px; font-weight: 500; letter-spacing: normal; }
+.fluunt-network ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 8px; list-style: none; margin: 0; padding: 0; }
+.fluunt-network a { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 48px; padding: 9px 13px; border: 1px solid #ded9ce; border-inline-start: 3px solid var(--network-accent, #535a60); background: #fff; color: #22282d; font-size: 15px; }
+.fluunt-network a:hover, .fluunt-network a:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+.fluunt-network a[aria-current="page"] { font-weight: 700; }
+.fluunt-network .network-academy { --network-accent: #fd17cc; }
+.fluunt-network .network-interim { --network-accent: #31b6fd; }
+.fluunt-network .network-advisory { --network-accent: #f3c928; }
