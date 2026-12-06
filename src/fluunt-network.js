@@ -15,3 +15,8 @@ document.querySelectorAll('.fluunt-network details').forEach((menu) => {
     }
   });
 });
+
+const copyrightYear = new Date().getFullYear();
+document.querySelectorAll('[data-copyright-year]').forEach((year) => {
+  year.textContent = ` ${copyrightYear}`;
+});
