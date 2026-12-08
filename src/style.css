@@ -314,5 +314,6 @@ section[id]{scroll-margin-top:125px}
 .page-faq { padding-block: clamp(40px, 6vw, 72px); margin-inline: auto; }
 
 .faq-band { background: var(--surface); }
+.faq-band h2 { font-size: clamp(32px, 4vw, 51px); font-weight: 400; line-height: 1.1; letter-spacing: -.045em; margin: 0 0 14px; }
 .faq-band details { margin-top: 0; border-block-end: 0; }
 .faq-band details:first-of-type { border-block-start: 0; }
