@@ -276,7 +276,7 @@ section[id]{scroll-margin-top:125px}
 }
 
 .footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 25px; font-size: 14px; }
-.footer nav { display: flex; width: auto; gap: 8px 18px; flex-wrap: wrap; }
+.footer nav.footer-links { display: block; }
 .footer a { text-decoration: underline; text-underline-offset: .23em; }
 
 .certification-details { margin-top: 16px; border-block: 1px solid var(--line); }
