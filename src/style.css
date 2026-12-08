@@ -313,5 +313,6 @@ section[id]{scroll-margin-top:125px}
 
 .page-faq { padding-block: clamp(40px, 6vw, 72px); margin-inline: auto; }
 
+[aria-labelledby="faq-title"] { border-block-start: 1px solid var(--line); }
 [aria-labelledby="faq-title"] > details { margin-top: 0; border-block-end: 0; }
 [aria-labelledby="faq-title"] > details:first-of-type { border-block-start: 0; }
