@@ -317,3 +317,6 @@ section[id]{scroll-margin-top:125px}
 .faq-band h2 { font-size: clamp(32px, 4vw, 51px); font-weight: 400; line-height: 1.1; letter-spacing: -.045em; margin: 0 0 14px; }
 .faq-band details { margin-top: 0; border-block-end: 0; }
 .faq-band details:first-of-type { border-block-start: 0; }
+
+/* Compensate for the transparent border in the official PCC image. */
+.certification-badges .pcc-badge { transform: scale(1.17); }
