@@ -275,7 +275,7 @@ section[id]{scroll-margin-top:125px}
   object-fit: contain;
 }
 
-.footer a, .footer a:hover { text-decoration: none; }
+.footer a[href] { text-decoration: underline; text-underline-offset: .23em; }
 .footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 25px; font-size: 14px; }
 .footer nav.footer-links { display: block; }
 
