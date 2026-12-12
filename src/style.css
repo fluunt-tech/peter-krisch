@@ -275,9 +275,9 @@ section[id]{scroll-margin-top:125px}
   object-fit: contain;
 }
 
+.footer a, .footer a:hover { text-decoration: none; }
 .footer { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 25px; font-size: 14px; }
 .footer nav.footer-links { display: block; }
-.footer a { text-decoration: underline; text-underline-offset: .23em; }
 
 .certification-details { margin-top: 16px; border-block: 1px solid var(--line); }
 .certification-details summary { padding-block: 15px; color: var(--ink); font-weight: 650; cursor: pointer; }
@@ -291,7 +291,8 @@ section[id]{scroll-margin-top:125px}
 .fluunt-network h2 { margin: 0 0 14px; font-size: 20px; font-weight: 500; letter-spacing: normal; }
 .fluunt-network ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 8px; list-style: none; margin: 0; padding: 0; }
 .fluunt-network a, .fluunt-network summary { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 48px; padding: 9px 13px; border: 1px solid #ded9ce; border-inline-start: 3px solid var(--network-accent, #535a60); background: #fff; color: #22282d; font-size: 15px; }
-.fluunt-network a:hover, .fluunt-network a:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+.fluunt-network a { text-decoration: none; }
+.fluunt-network a:hover, .fluunt-network a:focus-visible { background: #f6f4ef; text-decoration: none; }
 .fluunt-network a[aria-current="page"] { font-weight: 700; }
 .fluunt-network .network-academy { --network-accent: #fd17cc; }
 .fluunt-network .network-interim { --network-accent: #31b6fd; }
