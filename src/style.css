@@ -320,3 +320,29 @@ section[id]{scroll-margin-top:125px}
 
 /* Compensate for the transparent border in the official PCC image. */
 .certification-badges .pcc-badge { transform: scale(1.17); }
+
+@media (max-width: 700px) {
+  .header.menu-ready .mobile-contact { padding-inline: 10px; font-size: 13px; }
+  .header.menu-ready .menu-toggle {
+    display: grid;
+    place-content: center;
+    gap: 4px;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 0;
+  }
+  .header .menu-toggle span { width: 18px; }
+  .header.menu-open .menu-toggle span:first-child { transform: translateY(6px) rotate(45deg); }
+  .header.menu-open .menu-toggle span:last-child { transform: translateY(-6px) rotate(-45deg); }
+  .header.menu-ready nav .nav-contact { padding-inline: 17px; }
+  .header.menu-ready nav .language-switch {
+    align-self: flex-start;
+    margin-block: 4px;
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    background: white;
+    font-size: 12px;
+    font-weight: 600;
+  }
+}
