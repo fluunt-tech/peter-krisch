@@ -266,13 +266,35 @@ section[id]{scroll-margin-top:125px}
 
 .certifications { margin-top: 24px; }
 .certifications h3 { margin: 0 0 12px; font-size: 20px; font-weight: 400; }
-.certification-badges { display: flex; flex-wrap: wrap; gap: 10px; width: fit-content; }
+.certification-badges {
+  --badge-size: clamp(62px, 10vw, 82px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px;
+  width: fit-content;
+}
 .certification-badges img {
   display: block;
-  width: clamp(62px, 10vw, 82px);
+  width: var(--badge-size);
   height: auto;
   aspect-ratio: 1;
   object-fit: contain;
+}
+
+.certification-badge-ihk {
+  position: relative;
+  width: var(--badge-size);
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+/* Crop the source from the shield tip through the original credential title. */
+.certification-badge-ihk img {
+  position: absolute;
+  top: -5.6%;
+  left: -18.75%;
+  width: 137.5%;
+  max-width: none;
 }
 
 .footer a[href] { text-decoration: underline; text-underline-offset: .23em; }
