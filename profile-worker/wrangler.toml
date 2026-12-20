@@ -1,0 +1,15 @@
+name = "interim-profile-mailer"
+main = "worker.js"
+compatibility_date = "2025-12-01"
+workers_dev = true
+
+[vars]
+SITE_ORIGIN = "https://interim.fluunt.de"
+
+[[durable_objects.bindings]]
+name = "RATE_LIMITS"
+class_name = "RateLimit"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RateLimit"]

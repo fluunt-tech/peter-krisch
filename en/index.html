@@ -102,6 +102,19 @@
           </div>
         </div>
       </section>
+      <section class="profile-request wrap" id="interim-profil" aria-labelledby="profile-request-title" hidden>
+        <h2 id="profile-request-title">Request my current interim profile</h2>
+        <form aria-describedby="profile-request-privacy">
+          <div class="profile-request-fields">
+            <label>Name <input name="name" autocomplete="name" maxlength="100" required></label>
+            <label>Email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+          </div>
+          <p id="profile-request-privacy">We use your details to send the profile. <a href="https://fluunt.de/en/legal/#privacy-policy">Privacy policy</a></p>
+          <div data-profile-challenge></div>
+          <button type="submit" class="button">Send the profile by email</button>
+          <p class="profile-request-status" role="status"></p>
+        </form>
+      </section>
       <section class="contact" id="kontakt" aria-labelledby="contact-title"><div class="wrap"><span class="section-label">WORK TOGETHER ON DELIVERY</span><h2 id="contact-title">Leading a difficult<br /><em>IT initiative?</em></h2><p>If you’re responsible for a critical IT initiative and need experienced support, let’s talk.</p><a class="button" href="#termin">Book an introductory call <span aria-hidden="true">↓</span></a></div></section>
       <section class="booking wrap" id="termin" aria-labelledby="booking-title">
         <span class="section-label">MAKE TIME TO TALK</span>
@@ -163,6 +176,7 @@
         <a data-email-recipient="aW5mb0BmbHV1bnQuZGU=" hidden style="display:none">Email</a><noscript><span>info [at] fluunt.de</span></noscript> · <a href="https://linkedin.com/in/peterkrisch" aria-label="Peter Krisch on LinkedIn">LinkedIn</a> · <a href="https://fluunt.de/en/legal/#legal-notice">Legal notice</a> · <a href="https://fluunt.de/en/legal/#privacy-policy">Privacy policy</a> · <a href="https://360.bizboost.de/en/">BIZ &amp; BOOST</a> · <a href="https://bizboost.de/" hreflang="de">AVGS Coaching</a>
       </nav>
     </footer>
+    <script type="module" src="/src/profile-request.js"></script>
     <script type="module" src="/src/navigation.js"></script>
     <script type="module" src="/src/hero-motion.js"></script>
     <script type="module" src="/src/fluunt-network.js"></script>
