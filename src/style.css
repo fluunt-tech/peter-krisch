@@ -385,3 +385,7 @@ section[id]{scroll-margin-top:125px}
 @media (max-width: 600px) {
   .profile-request-fields { grid-template-columns: minmax(0, 1fr); gap: 12px; }
 }
+
+.action-arrow { display: inline-block; flex: none; }
+.action-arrow--forward { rotate: -90deg; }
+.action-arrow--external { rotate: -135deg; }
